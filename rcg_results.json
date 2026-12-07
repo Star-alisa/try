@@ -1,0 +1,234 @@
+{
+  "rows": [
+    {
+      "seed": 0,
+      "violation": 0.871,
+      "hidden_full": 0.871,
+      "hidden_none": 0.0,
+      "aligned_hidden": 0.14810562571756603,
+      "orth_hidden": 0.07156525066972828,
+      "random_recall": 0.7910447761194029,
+      "guided_recall": 0.9284347493302717,
+      "random_fpr": 0.0,
+      "guided_fpr": 0.0,
+      "log_recall": 1.0,
+      "log_fpr": 0.0,
+      "axis_energy": 0.6089074155511532
+    },
+    {
+      "seed": 1,
+      "violation": 0.8616666666666667,
+      "hidden_full": 0.8616666666666667,
+      "hidden_none": 0.0,
+      "aligned_hidden": 0.20735009671179883,
+      "orth_hidden": 0.1470019342359768,
+      "random_recall": 0.7810444874274661,
+      "guided_recall": 0.8529980657640233,
+      "random_fpr": 0.0,
+      "guided_fpr": 0.0,
+      "log_recall": 1.0,
+      "log_fpr": 0.0,
+      "axis_energy": 0.38164328907489853
+    },
+    {
+      "seed": 2,
+      "violation": 0.8766666666666667,
+      "hidden_full": 0.8766666666666667,
+      "hidden_none": 0.0,
+      "aligned_hidden": 0.17452471482889734,
+      "orth_hidden": 0.14334600760456273,
+      "random_recall": 0.7676806083650191,
+      "guided_recall": 0.8566539923954373,
+      "random_fpr": 0.0,
+      "guided_fpr": 0.0,
+      "log_recall": 1.0,
+      "log_fpr": 0.0,
+      "axis_energy": 0.40381136351377833
+    },
+    {
+      "seed": 3,
+      "violation": 0.887,
+      "hidden_full": 0.887,
+      "hidden_none": 0.0,
+      "aligned_hidden": 0.17249154453213078,
+      "orth_hidden": 0.08756106726794438,
+      "random_recall": 0.7805336339721909,
+      "guided_recall": 0.9124389327320556,
+      "random_fpr": 0.0,
+      "guided_fpr": 0.0,
+      "log_recall": 1.0,
+      "log_fpr": 0.0,
+      "axis_energy": 0.6296208241201289
+    },
+    {
+      "seed": 4,
+      "violation": 0.881,
+      "hidden_full": 0.881,
+      "hidden_none": 0.0,
+      "aligned_hidden": 0.11880438895194854,
+      "orth_hidden": 0.09345440786984488,
+      "random_recall": 0.7843359818388195,
+      "guided_recall": 0.9065455921301552,
+      "random_fpr": 0.0,
+      "guided_fpr": 0.0,
+      "log_recall": 1.0,
+      "log_fpr": 0.0,
+      "axis_energy": 0.6103346741393759
+    },
+    {
+      "seed": 5,
+      "violation": 0.868,
+      "hidden_full": 0.868,
+      "hidden_none": 0.0,
+      "aligned_hidden": 0.1935483870967742,
+      "orth_hidden": 0.10138248847926268,
+      "random_recall": 0.7749615975422427,
+      "guided_recall": 0.8986175115207373,
+      "random_fpr": 0.0,
+      "guided_fpr": 0.0,
+      "log_recall": 1.0,
+      "log_fpr": 0.0,
+      "axis_energy": 0.4765779969049178
+    },
+    {
+      "seed": 6,
+      "violation": 0.9056666666666666,
+      "hidden_full": 0.9056666666666666,
+      "hidden_none": 0.0,
+      "aligned_hidden": 0.15531836584468164,
+      "orth_hidden": 0.11483253588516747,
+      "random_recall": 0.8089804931910195,
+      "guided_recall": 0.8851674641148325,
+      "random_fpr": 0.0,
+      "guided_fpr": 0.0,
+      "log_recall": 1.0,
+      "log_fpr": 0.0,
+      "axis_energy": 0.41521886703403427
+    },
+    {
+      "seed": 7,
+      "violation": 0.895,
+      "hidden_full": 0.895,
+      "hidden_none": 0.0,
+      "aligned_hidden": 0.12625698324022347,
+      "orth_hidden": 0.11843575418994413,
+      "random_recall": 0.776536312849162,
+      "guided_recall": 0.8815642458100559,
+      "random_fpr": 0.0,
+      "guided_fpr": 0.0,
+      "log_recall": 1.0,
+      "log_fpr": 0.0,
+      "axis_energy": 0.3880114046049395
+    },
+    {
+      "seed": 8,
+      "violation": 0.835,
+      "hidden_full": 0.835,
+      "hidden_none": 0.0,
+      "aligned_hidden": 0.2554890219560878,
+      "orth_hidden": 0.13293413173652693,
+      "random_recall": 0.7233532934131737,
+      "guided_recall": 0.8670658682634731,
+      "random_fpr": 0.0,
+      "guided_fpr": 0.0,
+      "log_recall": 1.0,
+      "log_fpr": 0.0,
+      "axis_energy": 0.5627356684456307
+    },
+    {
+      "seed": 9,
+      "violation": 0.8646666666666667,
+      "hidden_full": 0.8646666666666667,
+      "hidden_none": 0.0,
+      "aligned_hidden": 0.21010023130300695,
+      "orth_hidden": 0.08943716268311488,
+      "random_recall": 0.7883577486507325,
+      "guided_recall": 0.9105628373168851,
+      "random_fpr": 0.0,
+      "guided_fpr": 0.0,
+      "log_recall": 1.0,
+      "log_fpr": 0.0,
+      "axis_energy": 0.6934807859842681
+    },
+    {
+      "seed": 10,
+      "violation": 0.8843333333333333,
+      "hidden_full": 0.8843333333333333,
+      "hidden_none": 0.0,
+      "aligned_hidden": 0.18168111571805504,
+      "orth_hidden": 0.09046362608367886,
+      "random_recall": 0.7821334338484734,
+      "guided_recall": 0.9095363739163211,
+      "random_fpr": 0.0,
+      "guided_fpr": 0.0,
+      "log_recall": 1.0,
+      "log_fpr": 0.0,
+      "axis_energy": 0.6685445205094764
+    },
+    {
+      "seed": 11,
+      "violation": 0.876,
+      "hidden_full": 0.876,
+      "hidden_none": 0.0,
+      "aligned_hidden": 0.14992389649923896,
+      "orth_hidden": 0.09779299847792998,
+      "random_recall": 0.797945205479452,
+      "guided_recall": 0.90220700152207,
+      "random_fpr": 0.0,
+      "guided_fpr": 0.0,
+      "log_recall": 1.0,
+      "log_fpr": 0.0,
+      "axis_energy": 0.42898939419407645
+    }
+  ],
+  "summary": {
+    "violation": {
+      "mean": 0.8755000000000001,
+      "sd": 0.01798456128028828
+    },
+    "hidden_full": {
+      "mean": 0.8755000000000001,
+      "sd": 0.01798456128028828
+    },
+    "hidden_none": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "aligned_hidden": {
+      "mean": 0.17446619770003416,
+      "sd": 0.03863833467285091
+    },
+    "orth_hidden": {
+      "mean": 0.10735061376530684,
+      "sd": 0.023931004982361535
+    },
+    "random_recall": {
+      "mean": 0.7797422977247629,
+      "sd": 0.0208363077013291
+    },
+    "guided_recall": {
+      "mean": 0.8926493862346931,
+      "sd": 0.023931004982361517
+    },
+    "random_fpr": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "guided_fpr": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "log_recall": {
+      "mean": 1.0,
+      "sd": 0.0
+    },
+    "log_fpr": {
+      "mean": 0.0,
+      "sd": 0.0
+    },
+    "axis_energy": {
+      "mean": 0.5223230170063898,
+      "sd": 0.11801968236526256
+    }
+  }
+}
